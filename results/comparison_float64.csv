@@ -1,0 +1,5 @@
+Methode,Taille originale (o),Taille compressee (o),CR,Reduction (%),RMSE (mV),PRD (%),Compression (ms),Decompression (ms),Sans perte
+delta,28800,28849,0.998,-0.17,0.0,0.0,0.044,0.027,exacte (arrondi machine)
+delta_zlib,28800,27348,1.053,5.04,0.0,0.0,0.958,0.172,exacte (arrondi machine)
+zlib,28800,27611,1.043,4.13,0.0,0.0,0.814,0.147,exacte
+dwt,28800,9959,2.892,65.42,0.000518,0.3134,1.007,0.176,avec perte

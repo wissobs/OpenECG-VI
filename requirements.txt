@@ -1,0 +1,12 @@
+# OpenECG-VI — dependances
+# Python 3.10 ou superieur
+
+numpy>=1.24
+scipy>=1.10
+wfdb>=4.1
+PyWavelets>=1.4
+pandas>=2.0
+PyQt6>=6.5
+pyqtgraph>=0.13
+matplotlib>=3.7      # uniquement pour les figures statiques du rapport
+pytest>=7.4

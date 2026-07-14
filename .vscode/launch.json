@@ -1,0 +1,30 @@
+{
+  "version": "5.4.0",
+  "configurations": [
+    {
+      "name": "Interface graphique",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Pipeline (ligne de commande)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/run_pipeline.py",
+      "args": ["--record", "100", "--seconds", "10"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Benchmark complet",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/examples/benchmark_compression.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

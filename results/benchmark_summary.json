@@ -1,0 +1,55 @@
+{
+  "date": "2026-07-14T21:11:01",
+  "source_donnees": "MIT-BIH 100",
+  "donnees_reelles_mitbih": true,
+  "avertissement": "Resultats obtenus sur des donnees MIT-BIH reelles.",
+  "conditions": {
+    "segment_s": 10.0,
+    "fs_hz": 360.0,
+    "n_samples": 3600,
+    "repetitions_chronometrage": 10,
+    "pretraitement": {
+      "lowcut_hz": 0.5,
+      "highcut_hz": 40.0,
+      "order": 4,
+      "normalization": "zscore"
+    },
+    "python": "3.12.0",
+    "plateforme": "Windows-11-10.0.26220-SP0"
+  },
+  "conclusion_float64": {
+    "meilleure_reduction": "dwt",
+    "meilleure_reduction_cr": 2.892,
+    "meilleure_fidelite": "zlib",
+    "meilleure_fidelite_prd": 0.0,
+    "plus_rapide": "delta",
+    "methodes_sans_perte": [
+      "delta",
+      "delta_zlib",
+      "zlib"
+    ],
+    "meilleur_compromis": "dwt",
+    "seuil_prd_utilise": 5.0,
+    "commentaire": "Parmi les methodes dont le PRD reste sous 5.0 %, 'dwt' offre le meilleur taux de compression. Le choix final depend de l'usage : une reconstruction exacte est necessaire pour un archivage a valeur legale, alors qu'une perte controlee est acceptable pour de la transmission ou du pre-traitement. Aucune methode n'est meilleure dans l'absolu."
+  },
+  "conclusion_int16": {
+    "meilleure_reduction": "delta_zlib",
+    "meilleure_reduction_cr": 2.755,
+    "meilleure_fidelite": "delta",
+    "meilleure_fidelite_prd": 0.0,
+    "plus_rapide": "delta",
+    "methodes_sans_perte": [
+      "delta",
+      "delta_zlib",
+      "zlib"
+    ],
+    "meilleur_compromis": "delta_zlib",
+    "seuil_prd_utilise": 5.0,
+    "commentaire": "Parmi les methodes dont le PRD reste sous 5.0 %, 'delta_zlib' offre le meilleur taux de compression. Le choix final depend de l'usage : une reconstruction exacte est necessaire pour un archivage a valeur legale, alors qu'une perte controlee est acceptable pour de la transmission ou du pre-traitement. Aucune methode n'est meilleure dans l'absolu."
+  },
+  "qrs": {
+    "n_r_peaks": 13,
+    "heart_rate_bpm": 74.44,
+    "mean_rr_s": 0.806
+  }
+}

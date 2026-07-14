@@ -1,0 +1,46 @@
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# ─── Environnements virtuels ───
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Tests et couverture ───
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ─── Données (volumineuses, re-téléchargeables) ───
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/exported/*
+!data/exported/.gitkeep
+
+# ─── Rapports de test générés ───
+tests/reports/*
+!tests/reports/.gitkeep
+
+# ─── IDE ───
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ─── Systèmes d'exploitation ───
+.DS_Store
+Thumbs.db
+desktop.ini

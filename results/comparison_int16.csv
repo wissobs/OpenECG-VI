@@ -1,0 +1,4 @@
+Methode,Taille originale (o),Taille compressee (o),CR,Reduction (%),RMSE (mV),PRD (%),Compression (ms),Decompression (ms),Sans perte
+delta,7200,7247,0.994,-0.65,0.0,0.0,0.037,0.026,exacte
+delta_zlib,7200,2613,2.755,63.71,0.0,0.0,1.0,0.069,exacte
+zlib,7200,3175,2.268,55.9,0.0,0.0,0.331,0.052,exacte
